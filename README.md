@@ -1,4 +1,4 @@
-# Tarea 3.7: API de Registro de Estudiantes 🎓
+# Tarea 3.7: API de Registro de Estudiantes
 
 ## Tecnologías Utilizadas
 * Python
